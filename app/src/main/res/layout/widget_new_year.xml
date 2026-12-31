@@ -24,7 +24,7 @@
         android:textColor="#F4D58D" android:textStyle="bold" android:textSize="12sp" android:gravity="center" />
     <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:paddingTop="5dp">
         <TextView android:id="@+id/days_value" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="00 DAYS" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="15sp" />
-        <TextView android:id="@+id/countdown_chrono" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="18sp" android:format="%s" />
+        <Chronometer android:id="@+id/countdown_chrono" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="18sp" android:format="%s" />
     </LinearLayout>
     <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="HAPPY NEW YEAR  ✨  2027" android:textColor="#FFE3A3"
         android:textStyle="bold" android:textSize="12sp" android:gravity="center" android:paddingTop="7dp" />
