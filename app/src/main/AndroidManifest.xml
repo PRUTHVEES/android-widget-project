@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application android:theme="@android:style/Theme.Material.Light.NoActionBar" android:label="Mumbai New Year Widget">
-        <receiver android:name=".NewYearWidgetProvider" android:exported="true" android:label="Mumbai New Year Clock & Countdown">
+        <receiver android:name=".NewYearWidgetProvider" android:exported="true" android:label="Mumbai New Year Clock &amp; Countdown">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
                 <action android:name="com.example.mumbainewyear.ACTION_REFRESH" />
