@@ -1,0 +1,31 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="14dp"
+    android:background="@drawable/widget_background">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="MUMBAI  ✦  INDIA" android:textColor="#F4D58D" android:textStyle="bold" android:textSize="12sp" android:letterSpacing="0.08" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="IST · UTC+5:30" android:textColor="#D9D7E8" android:textSize="10sp" />
+    </LinearLayout>
+
+    <TextClock android:id="@+id/live_clock" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:format12Hour="hh:mm:ss a" android:format24Hour="HH:mm:ss"
+        android:timeZone="Asia/Kolkata" android:textColor="#FFFFFF" android:textSize="32sp"
+        android:textStyle="bold" android:fontFamily="sans" android:gravity="center_horizontal"
+        android:paddingTop="5dp" />
+    <TextView android:id="@+id/live_date" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="THURSDAY · 31 DECEMBER 2026" android:textColor="#D7D8E8" android:textSize="10sp"
+        android:gravity="center" android:letterSpacing="0.06" />
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#66D9B86C" android:layout_marginTop="9dp" android:layout_marginBottom="8dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="✦  COUNTDOWN TO 2027  ✦"
+        android:textColor="#F4D58D" android:textStyle="bold" android:textSize="12sp" android:gravity="center" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:paddingTop="5dp">
+        <TextView android:id="@+id/days_value" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="00 DAYS" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="15sp" />
+        <TextView android:id="@+id/countdown_chrono" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:gravity="center" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="18sp" android:format="%s" />
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="HAPPY NEW YEAR  ✨  2027" android:textColor="#FFE3A3"
+        android:textStyle="bold" android:textSize="12sp" android:gravity="center" android:paddingTop="7dp" />
+</LinearLayout>

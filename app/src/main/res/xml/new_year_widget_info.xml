@@ -1,0 +1,10 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="150dp"
+    android:minResizeWidth="220dp"
+    android:minResizeHeight="130dp"
+    android:initialLayout="@layout/widget_new_year"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:updatePeriodMillis="0"
+    android:description="Mumbai live clock and New Year countdown" />
